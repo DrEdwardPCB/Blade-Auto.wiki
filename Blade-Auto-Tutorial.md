@@ -34,12 +34,41 @@ The crafting recipe of a Wrench is like below
 ---
 
 For a auto-bench work, it must be setup like the followings<br>
+
 [[/image/AutoBench-SetUp.PNG|alt=haha]]
+<br>
+
 * **There MUST be at least 2 hopper on top of the bench**.
 * To insert item to the workbench, **item MUST be loaded to the hopper in red circle or container that the circled hopper drain item from**.
 * optionally a hopper can place right below autobench to collect crafted item else item will be pop out in random direction from the bench<br>
 
 ---
+
+Auto-bench menu are the menu that you can see after clicking a bench with **Wrench**
+
+<br>
+<br>
+[[/image/AutoBench-Menu.PNG|alt=haha]]
+<br>
+<br>
+
+For a simplier explanation, below shows a bench menu with recipe inside it
+
+<br><br>
+[[/image/AutoBench-Menu-2.PNG|alt=haha]]
+<br><br>
+
+* **Crafting Area**: area that corresponds to 3x3 crafting area of Crafting bench
+* **Product**: If the server contains the recipe that you place, product will be show after reloading the menu by closing it and reopen it.
+* **Confirm**: this is used to save the recipe inside the bench and the bench will start working after pressing this button.
+* **Clear**: this is to clear the recipe saved by the Auto-bench and pop out all remaining item stored in the bench
+* **Get All Item**: this is used to pop out all item stored inside the bench without clear the recipe saved by the bench
+* **View All Item**: this is to view the item saved by the corresponding Auto-Bench
+
+an example of view all item is shown
+[[/image/AutoBench-List.PNG|alt=haha]]
+
+
 
 ## Usage
 ## Usage
