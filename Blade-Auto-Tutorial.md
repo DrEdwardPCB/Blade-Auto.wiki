@@ -26,9 +26,9 @@ The crafting recipe of a Wrench is like below
 <br>
 [[/image/Crafting Wrench.PNG|alt=haha]]
 <br>
-To Create a auto-bench, simply holding a **Wrench*** and right click the Crafting Bench<br>
+* To Create a auto-bench, simply holding a **Wrench**, and right click the Crafting Bench
 
-To access auto-bench menu to config or get info about the auto-bench later, just simply holding a **Wrench**, and right click the Crafting Bench<br>
+* To access auto-bench menu to config or get info about the auto-bench later, just simply holding a **Wrench**, and right click the Crafting Bench<br>
 
 ---
 
