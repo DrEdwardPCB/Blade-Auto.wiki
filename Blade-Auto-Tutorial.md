@@ -33,8 +33,8 @@ To access auto-bench menu to config or get info about the auto-bench later, just
 
 For a auto-bench work, it must be setup like the followings<br>
 [[/image/AutoBench-SetUp.PNG|alt=haha]]
-* **There MUST be at least 2 hopper on top of the bench**
-* To insert item to the workbench, **item MUST be loaded to the hopper in red circle or container that the circle hopper drain item from**
+* **There MUST be at least 2 hopper on top of the bench**.
+* To insert item to the workbench, **item MUST be loaded to the hopper in red circle or container that the circle hopper drain item from**.
 * optionally a hopper can place right below autobench to collect crafted item else item will be pop out in random direction from the bench<br>
 
 ---
