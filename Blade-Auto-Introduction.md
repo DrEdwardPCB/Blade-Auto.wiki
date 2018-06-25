@@ -1,3 +1,5 @@
+[[/image/minecraft-sword.png|alt=haha]]
+background sword image from google
 # Greetings:
 This plugin is a solution to Auto workbench created by Dr_EdwardPCB.<br>
 this is the first plugin of blade series and will be constantly updated, stay tune.<br>
