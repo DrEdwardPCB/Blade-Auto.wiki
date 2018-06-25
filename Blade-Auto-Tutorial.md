@@ -81,5 +81,5 @@ FAQ:
 
 this is a working example of a bench being configure to craft a crafting bench
 
-[[/image/Autobench-Work-1.PNG|alt=haha]]
-[[/image/Autobench-Work-2.PNG|alt=haha]]
+[[/image/AutoBench-Work-1.PNG|alt=haha]]
+[[/image/AutoBench-Work-2.PNG|alt=haha]]
