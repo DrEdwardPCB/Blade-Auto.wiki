@@ -14,7 +14,7 @@ To Download this plugin please click the below link, download the latest version
 * make sure your server is a spigot server
 * make sure you have downloaded correct plugin version
 ### Server SetUp
-* In the `Spigot.yml` make sure it is having the setting of below
+* In the `Spigot.yml` make sure it is having the setting of below<br>
 ![haha](https://lh4.googleusercontent.com/x00lbNFPIkXac6Vtuy05e8JY6iYarGKy4DLtzOVuI5_mqi58KSLaBJJvpU_JUGPKHB_vTO73BbUh972CO3LJuyH-uuSu2BzkK7Yo0gFUKT2E-Siu-w=w170)
 ### In-Game SetUp
 ## Usage
