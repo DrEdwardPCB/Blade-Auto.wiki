@@ -68,7 +68,18 @@ For a simplier explanation, below shows a bench menu with recipe inside it
 an example of view all item is shown
 [[/image/AutoBench-List.PNG|alt=haha]]
 
+---
 
+FAQ:
+
+* Removing Auto-Bench?<br> simply destroy it by breaking it
+* Cannot access menu?<br> you must right click the bench with Wrench on your main hand
+* can Auto-Bench work as normal bench?<br> yes, just right click without holding a bench
+* Cannot access menu even if Wrench is on mainhand?<br> the bench will lock itself when it is accepting item, at this time no one can access the menu, not even the admin or creator of the plugin, it will unlock once finish accepting all item
 
 ## Usage
-## Usage
+
+this is a working example of a bench being configure to craft a crafting bench
+
+[[/image/Autobench-Work-1.PNG|alt=haha]]
+[[/image/Autobench-Work-2.PNG|alt=haha]]
